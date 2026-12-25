@@ -1,5 +1,16 @@
 # ⚽ Futebol Clube
 
+Aplicação com interface e API para acompanhar equipes, partidas e classificação de futebol.
+
+## Por onde começar
+
+- [app/backend/src/controllers/Leaderboard.ts](./app/backend/src/controllers/Leaderboard.ts)
+- [app/backend/src/controllers/Match.ts](./app/backend/src/controllers/Match.ts)
+
+## Sugestão de validação
+
+Conferir o desempate entre duas equipes e o efeito de partidas em andamento.
+
 ![Languages](https://img.shields.io/github/languages/top/Ikarosv/futebol-clube)
 ![License](https://img.shields.io/github/license/Ikarosv/futebol-clube)
 
